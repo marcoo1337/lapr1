@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="ApacheCommonsMath">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/libs/commons-math4-core-4.0-beta1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-math4-legacy-4.0-beta1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-math4-legacy-core-4.0-beta1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-math4-legacy-exception-4.0-beta1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

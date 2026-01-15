@@ -1,0 +1,31 @@
+<component name="libraryTable">
+  <library name="Apache Commons Numbers">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-angle-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-arrays-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-combinatorics-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-complex-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-core-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-field-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-fraction-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-gamma-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-primes-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-quaternion-1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-rootfinder-1.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-angle-1.2-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-arrays-1.2-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-combinatorics-1.2-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-complex-1.2-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-core-1.2-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-field-1.2-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-fraction-1.2-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-gamma-1.2-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-primes-1.2-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-quaternion-1.2-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/commons-numbers-rootfinder-1.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

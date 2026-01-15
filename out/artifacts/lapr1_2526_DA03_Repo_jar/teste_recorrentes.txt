@@ -1,0 +1,7 @@
+--- Modo Não Interativo ---
+A executar funcionalidade: 7
+--- Executar Opção 7 ---
+Dimensão definida através do argumento: 3x3
+A construir a Matriz Laplaciana e a calcular o determinante...
+Total Recorrentes: 100352
+Tempo de cálculo: 34 ms

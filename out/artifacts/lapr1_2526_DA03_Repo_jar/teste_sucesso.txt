@@ -1,0 +1,37 @@
+--- Modo Não Interativo ---
+A executar funcionalidade: 9
+--- Executar Opção 9 ---
+Dimensão definida através do argumento: 5x5
+A construir a Matriz Laplaciana...
+Laplaciana construída. A calcular decomposição espectral...
+ ESPECTRO DA LAPLACIANA 5x5
+  (MÉTODO NUMÉRICO)
+Valores Próprios:
+  ?1 = 7,4641
+  ?2 = 6,7321
+  ?3 = 6,7321
+  ?4 = 6,0000
+  ?5 = 5,7321
+  ?6 = 5,7321
+  ?7 = 5,0000
+  ?8 = 5,0000
+  ?9 = 4,7321
+  ?10 = 4,7321
+  ?11 = 4,0000
+  ?12 = 4,0000
+  ?13 = 4,0000
+  ?14 = 4,0000
+  ?15 = 4,0000
+  ?16 = 3,2679
+  ?17 = 3,2679
+  ?18 = 3,0000
+  ?19 = 3,0000
+  ?20 = 2,2679
+  ?21 = 2,2679
+  ?22 = 2,0000
+  ?23 = 1,2679
+  ?24 = 1,2679
+  ?25 = 0,5359
+
+[Vetores próprios omitidos - matriz muito grande]
+Tempo de cálculo: 59 ms
